@@ -132,7 +132,7 @@ GitHub Actions는 테스트뿐 아니라 배포 구성과 의존성을 함께 �
 
 | 영역 | 기술 | 위치 |
 |---|---|---|
-| 업무 API | Java 21 · Spring Boot 3.5 · Spring Security · Flyway | [backend](./backend/README.md) |
+| 업무 API | Java 21 · Spring Boot 4.0 · Spring Security · Flyway | [backend](./backend/README.md) |
 | AI 서비스 | Python · FastAPI · 하이브리드 검색 · 선택형 Bedrock | [ai-service](./ai-service/README.md) |
 | 웹·BFF | Next.js · React · TypeScript | [frontend](./frontend/README.md) |
 | 데이터 | PostgreSQL 17 · pgvector · 합성 데이터 | [데이터 런북](./docs/runbooks/SYNTHETIC_DATASET_V3.md) |

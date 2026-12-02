@@ -8,10 +8,10 @@
 
 ## 기술 기준
 
-- Java 21, Spring Boot 3.5.16, Gradle 8.14.3 Wrapper
+- Java 21, Spring Boot 4.0.10, Gradle 8.14.3 Wrapper
 - PostgreSQL 17.11, Spring Data JPA·JDBC, Flyway V77
 - Spring MVC·Security·Validation, Actuator
-- JUnit 5, Testcontainers
+- JUnit Jupiter, Testcontainers
 
 ## 로컬 실행
 
