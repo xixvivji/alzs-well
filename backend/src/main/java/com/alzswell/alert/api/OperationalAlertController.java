@@ -107,6 +107,6 @@ public class OperationalAlertController {
     }
 
     private boolean has(Authentication authentication, String authority) {
-        return authentication.getAuthorities().stream().anyMatch(item -> item.getAuthority().equals(authority));
+        return authentication.getAuthorities().stream().anyMatch(item -> authority.equals(item.getAuthority()));
     }
 }

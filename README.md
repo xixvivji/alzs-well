@@ -8,9 +8,12 @@
 
 [설계와 운영 사례](#설계와-운영-사례) · [배포 검증 기록](./docs/RELEASE_V0_1_4.md) · [인프라 코드](./infra/aws-staging/foundation.yaml)
 
-## 담당 역할
+## 김지원의 기여
 
-**전체 인프라 설계·구축·배포·운영을 담당했습니다.** AWS 네트워크와 컴퓨팅·DB 구성, IAM·비밀 관리, 컨테이너 배포 환경, 배포 검증과 운영 문서화를 맡았습니다.
+- CloudFormation으로 VPC와 사설 서브넷을 구성하고, 운영자가 SSM을 통해 EC2에 접근하도록 했습니다. 데이터베이스는 사설망에 두었습니다. [네트워크 구성](https://github.com/xixvivji/alzs-well/blob/6f80be4ca9a0fb19bc411036d1b1a5ade9ba6c32/infra/aws-staging/foundation.yaml)
+- 시연 배포에 필요한 권한에 만료 조건을 두고, 합성 데이터로 고객과 직원의 업무 흐름을 점검한 결과를 릴리스 문서에 남겼습니다. [배포 검증 기록](https://github.com/xixvivji/alzs-well/blob/6f80be4ca9a0fb19bc411036d1b1a5ade9ba6c32/docs/RELEASE_V0_1_4.md)
+
+![고객이 금융 홈과 이용 안내를 선택하는 시작 화면](<.impeccable/review/desktop.png>)
 
 ## 주요 구현
 
@@ -129,7 +132,7 @@ GitHub Actions는 테스트뿐 아니라 배포 구성과 의존성을 함께 �
 
 | 영역 | 기술 | 위치 |
 |---|---|---|
-| 업무 API | Java 21 · Spring Boot 3.5 · Spring Security · Flyway | [backend](./backend/README.md) |
+| 업무 API | Java 21 · Spring Boot 4.0 · Spring Security · Flyway | [backend](./backend/README.md) |
 | AI 서비스 | Python · FastAPI · 하이브리드 검색 · 선택형 Bedrock | [ai-service](./ai-service/README.md) |
 | 웹·BFF | Next.js · React · TypeScript | [frontend](./frontend/README.md) |
 | 데이터 | PostgreSQL 17 · pgvector · 합성 데이터 | [데이터 런북](./docs/runbooks/SYNTHETIC_DATASET_V3.md) |
