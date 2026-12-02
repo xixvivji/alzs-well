@@ -40,6 +40,6 @@ public class SignalController {
 
     private boolean hasReadAll(Authentication authentication) {
         return authentication.getAuthorities().stream()
-                .anyMatch(authority -> authority.getAuthority().equals("DETECTION_READ_ALL"));
+                .anyMatch(authority -> "DETECTION_READ_ALL".equals(authority.getAuthority()));
     }
 }
